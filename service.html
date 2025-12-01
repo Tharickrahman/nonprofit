@@ -248,11 +248,117 @@
       </div>
 
       <div class="center reveal">
-        <a class="btn white">Apply to Volunteer →</a>
+        <a href="login.html" class="btn white">Apply to Volunteer →</a>
+
       </div>
     </div>
   </section>
 
+ <footer class="site-footer">
+    <div class="footer-inner">
+
+      <!-- Brand Info -->
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo-link">
+          <img src="assets/stackly_logo.webp" alt="Agency Logo" class="footer-logo">
+        </a>
+
+        <p class="footer-text">
+          HopeHands Foundation is committed to empowering communities through education, healthcare, and sustainable
+          development.We believe in transparency, compassion, and the power of collective action to transform lives.
+        </p>
+
+        <div class="footer-subscribe">
+          <p class="subscribe-label">🚀 Grow With Our Weekly Marketing Tips</p>
+
+          <form class="subscribe-form" onsubmit="return checkEmail(event)">
+            <input id="emailInput" type="email" placeholder="Enter your email address" class="subscribe-input">
+            <button type="button" class="subscribe-button" onclick="go404()">Subscribe</button>
+            <script> function go404() {
+                window.location.href = "404.html";
+              }
+            </script>
+
+          </form>
+
+          <script>
+            function checkEmail(event) {
+              const email = document.getElementById("emailInput").value;
+              if (email.trim() === "") {
+                alert("Please enter your email.");
+                return false;
+              }
+              window.location.href = "thanks.html";
+              return false;
+            }
+          </script>
+
+          <p class="subscribe-hint">
+            No spam. Only high-value insights, case studies, and growth hacks.
+          </p>
+        </div>
+      </div>
+
+      <!-- Footer Links -->
+      <div class="footer-columns">
+
+        <div class="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="404.html">Disaster Relief</a></li>
+            <li><a href="404.html">Emergency Aid</a></li>
+            <li><a href="404.html">Food Distribution</a></li>
+            <li><a href="404.html">Water Supply</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="price.html">About Us</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="404.html">Water Well Construction</a></li>
+            <li><a href="404.html">Rural Development Projects</a></li>
+            <li><a href="404.html">Guides & Tutorials</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom">
+
+      <div class="footer-bottom-left">
+        <p>© All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="404.html">Privacy Policy</a>
+          <span>•</span>
+          <a href="404.html">Terms & Conditions</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom-right">
+        <div class="social-icons">
+          <a href="404.html" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png"
+              class="social-icon"></a>
+          <a href="404.html" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"
+              class="social-icon"></a>
+          <a href="404.html" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png"
+              class="social-icon"></a>
+          <a href="404.html" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png"
+              class="social-icon"></a>
+        </div>
+      </div>
+    </div>
+  </footer>
 
 </body>
 <script src="script.js"></script>

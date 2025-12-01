@@ -16,6 +16,8 @@ body {
 }
 
 /* Floating Background Shapes */
+
+
 .bg-shape {
     position: absolute;
     border-radius: 50%;
@@ -37,6 +39,26 @@ body {
     background: #10b981;
     bottom: -100px;
     right: -80px;
+}
+.back-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 10px 18px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    color: #fff;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    transition: 0.25s ease;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    /* FIX BUTTON NOT CLICKING */
+    position: absolute;
+    z-index: 9999; /* brings button to the top */
 }
 
 /* SIGNUP CARD */
