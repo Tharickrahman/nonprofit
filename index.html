@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly non profit</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/stackly_logo.webp">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/stackly_logo.webp" alt="Transport Logo" class="logo-img">
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item home-dropdown">
+                    <a href="index.html" class="nav-link">Home1</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="home1.html" class="dropdown-link">Home2</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="service.html" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="dash.html" class="nav-link">Dashboard</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="login.html" class="nav-link">Login</a>
+                </li>
+            </ul>
+
+            <!-- Hamburger Menu -->
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+   
+<!-- HERO -->
+<header class="hero">
+    <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=1600" class="hero-bg">
+
+    <div class="hero-content reveal">
+        <span class="hero-badge">Building Hope, Changing Lives</span>
+
+        <h1 class="hero-title">
+            Together We <span class="accent">Transform Communities</span>
+        </h1>
+
+        <p class="hero-sub">
+            Every contribution creates opportunities for education, healthcare, and sustainable growth.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#" class="btn primary">Donate Now</a>
+            <button id="videoBtn" class="btn ghost">Watch Video ▶</button>
+        </div>
+    </div>
+
+    <!-- Floating Stats -->
+    <div class="stat-box reveal">
+        <div class="stat"><span class="num" data-target="15000">0</span><p>Lives Impacted</p></div>
+        <div class="stat"><span class="num" data-target="2500000">0</span><p>Funds Raised</p></div>
+        <div class="stat"><span class="num" data-target="50">0</span><p>Countries</p></div>
+        <div class="stat"><span class="num" data-target="200">0</span><p>Volunteers</p></div>
+    </div>
+</header>
+
+<!-- ABOUT -->
+<section class="about container">
+    <div class="about-grid">
+        <div class="about-img reveal">
+            <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=800">
+            <div class="experience">15+ Years</div>
+        </div>
+
+        <div class="about-content reveal">
+            <span class="pill">About HopeHands</span>
+            <h2>Empowering Communities Since 2008</h2>
+            <p class="lead">
+                We work to transform lives by providing education, essential healthcare,
+                clean water, and community development programs.
+            </p>
+
+            <ul class="checklist">
+                <li>Transparent fund management</li>
+                <li>Community-driven projects</li>
+                <li>Long-term sustainable impact</li>
+                <li>Global reach, local partnerships</li>
+            </ul>
+
+            <a href="#" class="btn dark">Learn More</a>
+        </div>
+    </div>
+</section>
+
+<!-- Causes -->
+<section class="causes container">
+    <div class="section-head reveal">
+        <div class="badge">Our Causes</div>
+        <h2>Make a Lasting Difference</h2>
+        <p>Support our ongoing humanitarian initiatives worldwide.</p>
+    </div>
+
+    <div class="cause-grid">
+        <article class="cause-card reveal">
+            <img src="https://images.unsplash.com/photo-1467803738586-46b7eb7b16a1?w=800">
+            <div class="card-body">
+                <span class="cat">Education</span>
+                <h3>Build Schools</h3>
+                <p>Help underprivileged children access quality education.</p>
+                <div class="progress"><div class="bar" style="--pct:65%"></div></div>
+                <div class="meta"><span>$45,000 raised</span><span>Goal $75,000</span></div>
+                <a class="btn small" href="#">Donate</a>
+            </div>
+        </article>
+
+        <article class="cause-card reveal">
+            <img src="https://images.unsplash.com/photo-1559757175-0d1a5d11f2d3?w=800">
+            <div class="card-body">
+                <span class="cat">Healthcare</span>
+                <h3>Medical Camps</h3>
+                <p>Provide essential medical treatment to remote villages.</p>
+                <div class="progress"><div class="bar" style="--pct:72%"></div></div>
+                <div class="meta"><span>$32,000 raised</span><span>Goal $50,000</span></div>
+                <a class="btn small" href="#">Donate</a>
+            </div>
+        </article>
+
+        <article class="cause-card reveal">
+            <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=1600">
+            <div class="card-body">
+                <span class="cat">Clean Water</span>
+                <h3>Water Wells</h3>
+                <p>Bring clean drinking water to communities in need.</p>
+                <div class="progress"><div class="bar" style="--pct:50%"></div></div>
+                <div class="meta"><span>$28,000 raised</span><span>Goal $40,000</span></div>
+                <a class="btn small" href="#">Donate</a>
+            </div>
+        </article>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta container reveal">
+    <h2>Join Us in Making a Difference</h2>
+    <p>Together, we can transform lives and inspire hope.</p>
+    <div class="cta-actions">
+        <a href="#" class="btn primary">Start Donating</a>
+        <a href="#" class="btn dark">Contact Us</a>
+    </div>
+</section>
+
+<!-- Video Modal -->
+<div class="modal" id="videoModal">
+    <div class="modal-inner">
+        <button id="closeVideo" class="close">✕</button>
+        <div class="video">▶ Video Placeholder</div>
+    </div>
+</div>
+</body>
+<script src="script.js"></script>
+</html>

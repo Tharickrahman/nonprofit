@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly non profit</title>
+    <link rel="stylesheet" href="about.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/stackly_logo.webp">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/stackly_logo.webp" alt="Transport Logo" class="logo-img">
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item home-dropdown">
+                    <a href="index.html" class="nav-link">Home1</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="home1.html" class="dropdown-link">Home2</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="service.html" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="dash.html" class="nav-link">Dashboard</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="login.html" class="nav-link">Login</a>
+                </li>
+            </ul>
+
+            <!-- Hamburger Menu -->
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+<main class="page">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-pattern" aria-hidden="true"></div>
+
+    <div class="hero-inner container">
+      <span class="hero-badge">About Us</span>
+      <h1 class="hero-title">Our Story of <strong>Hope</strong></h1>
+      <p class="hero-sub">For over 15 years, HopeHands has been transforming lives through compassionate action and sustainable community development.</p>
+    </div>
+  </header>
+
+  <!-- STORY -->
+  <section class="section section--white">
+    <div class="container grid grid-2 center-vert">
+      <div class="story-text reveal">
+        <span class="pill">Our Beginning</span>
+        <h2>From a Small Dream to Global Impact</h2>
+        <p>HopeHands Foundation was born from a simple belief: that every person deserves access to basic necessities and opportunities to thrive. What started as a small community initiative in 2008 has grown into a global movement touching lives across 50+ countries.</p>
+        <p>Our founder, James Anderson, witnessed firsthand the struggles of underserved communities during his travels. That experience ignited a passion that became the foundation of everything we do today.</p>
+
+        <blockquote class="quote">
+          “We believe that compassion in action creates ripples of change that transform not just individuals, but entire communities for generations.”
+          <footer>— James Anderson, Founder</footer>
+        </blockquote>
+      </div>
+
+      <div class="story-media reveal">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1000" alt="Community work">
+          <div class="decor decor-left"></div>
+          <div class="decor decor-right"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION & VISION -->
+  <section class="section section--muted">
+    <div class="container grid grid-2 gap-30">
+      <article class="card reveal">
+        <div class="icon-circle icon-emerald">🎯</div>
+        <h3>Our Mission</h3>
+        <p>To empower underprivileged communities through comprehensive development programs that address education, healthcare, food security, and clean water access. We work alongside local communities to create sustainable solutions that foster self-reliance and dignity.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="icon-circle icon-orange">👁️</div>
+        <h3>Our Vision</h3>
+        <p>A world where every individual, regardless of their circumstances, has access to basic necessities, quality education, and opportunities for a fulfilling life. We envision thriving communities where no one is left behind.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="badge">Our Journey</div>
+        <h2>Milestones Along the Way</h2>
+        <p class="muted">A timeline of growth, impact, and transformation.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- timeline items (data from your React array) -->
+        <div class="timeline-line" aria-hidden="true"></div>
+
+        <div class="timeline-items">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">2008</div>
+              <h4>Foundation Established</h4>
+              <p>HopeHands was founded with a mission to serve underprivileged communities.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal reverse">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">2012</div>
+              <h4>First International Project</h4>
+              <p>Expanded operations to Kenya, launching our first clean water initiative.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">2015</div>
+              <h4>Education Program Launch</h4>
+              <p>Started scholarship programs supporting 500+ students annually.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal reverse">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">2018</div>
+              <h4>10 Year Milestone</h4>
+              <p>Celebrated 10 years of impact with 25,000+ lives transformed.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">2021</div>
+              <h4>Global Recognition</h4>
+              <p>Received UN recognition for sustainable development contributions.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal reverse">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">2024</div>
+              <h4>Expanding Horizons</h4>
+              <p>Operating in 50+ countries with 200+ active volunteers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="section section--values">
+    <div class="container">
+      <div class="section-head light reveal">
+        <div class="badge light">What We Stand For</div>
+        <h2 class="light">Our Core Values</h2>
+        <p class="muted light">The principles that guide every decision we make.</p>
+      </div>
+
+      <div class="grid grid-4 gap-18">
+        <div class="value-card reveal">
+          <div class="value-icon">💙</div>
+          <h4>Compassion</h4>
+          <p>We lead with empathy and genuine care for every individual we serve.</p>
+        </div>
+
+        <div class="value-card reveal">
+          <div class="value-icon">🎯</div>
+          <h4>Integrity</h4>
+          <p>Transparent operations and accountable fund management.</p>
+        </div>
+
+        <div class="value-card reveal">
+          <div class="value-icon">🤝</div>
+          <h4>Community</h4>
+          <p>Empowering local leaders and community-driven solutions.</p>
+        </div>
+
+        <div class="value-card reveal">
+          <div class="value-icon">🏆</div>
+          <h4>Excellence</h4>
+          <p>Striving for the highest standards in all our programs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="badge">Our Leadership</div>
+        <h2>Meet the Team</h2>
+        <p class="muted">Passionate individuals dedicated to making a difference.</p>
+      </div>
+
+      <div class="team-grid">
+        <!-- team items from your array -->
+      
+
+      
+
+        <div class="team-card reveal">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400" alt="Robert Martinez">
+          <div class="team-info">
+            <h4>Robert Martinez</h4>
+            <p class="muted">Operations Manager</p>
+          </div>
+        </div>
+
+        <div class="team-card reveal">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400" alt="Amanda Foster">
+          <div class="team-info">
+            <h4>Amanda Foster</h4>
+            <p class="muted">Community Relations</p>
+          </div>
+        </div>
+
+        <div class="team-card reveal">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" alt="David Kim">
+          <div class="team-info">
+            <h4>David Kim</h4>
+            <p class="muted">Finance Director</p>
+          </div>
+        </div>
+
+        <div class="team-card reveal">
+          <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=400" alt="Sofia Patel">
+          <div class="team-info">
+            <h4>Sofia Patel</h4>
+            <p class="muted">Volunteer Coordinator</p>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section--muted">
+    <div class="container text-center">
+      <h2>Join Us in Making a Difference</h2>
+      <p class="muted">Whether you volunteer, donate, or spread the word, you become part of our mission.</p>
+      <div class="cta-actions">
+        <a href="#signup" class="btn btn-primary">Get Involved</a>
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+ 
+</main>
+
+
+
+
+</body>
+<script src="script.js"></script>
+</html>

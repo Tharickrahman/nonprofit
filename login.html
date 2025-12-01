@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - HopeHands</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <!-- Background Shapes -->
+    <div class="bg-shape shape1"></div>
+    <div class="bg-shape shape2"></div>
+
+    <div class="signup-container">
+        <form class="signup-card" id="signupForm">
+            <h2>Create an Account</h2>
+            <p class="subtitle">Join us and help make a difference.</p>
+
+            <!-- Full Name -->
+            <div class="input-group">
+                <span class="icon">👤</span>
+                <input type="text" id="name" placeholder="Full Name" required>
+            </div>
+
+            <!-- Email -->
+            <div class="input-group">
+                <span class="icon">📧</span>
+                <input type="email" id="email" placeholder="Email Address" required>
+            </div>
+
+            <!-- Password -->
+            <div class="input-group">
+                <span class="icon">🔒</span>
+                <input type="password" id="password" placeholder="Password" required>
+                <span class="toggle" onclick="togglePassword()">👁</span>
+            </div>
+
+            <!-- Confirm Password -->
+            <div class="input-group">
+                <span class="icon">🔒</span>
+                <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+            </div>
+
+            <button type="submit" class="btn">Sign Up</button>
+
+            <p class="login-text">Already have an account? <a href="sign.html">Login</a></p>
+        </form>
+
+        <!-- Success Popup -->
+        <div class="success-popup hidden" id="successPopup">
+            <div class="popup-box">
+                <h3>🎉 Account Created!</h3>
+                <p>Your account has been successfully created.</p>
+                <button onclick="closePopup()" class="btn small">Continue</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="signup.js"></script>
+
+</body>
+</html>

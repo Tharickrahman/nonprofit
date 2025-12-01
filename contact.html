@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly non profit</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/stackly_logo.webp">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/stackly_logo.webp" alt="Transport Logo" class="logo-img">
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item home-dropdown">
+                    <a href="index.html" class="nav-link">Home1</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="home1.html" class="dropdown-link">Home2</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="service.html" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="dash.html" class="nav-link">Dashboard</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="login.html" class="nav-link">Login</a>
+                </li>
+            </ul>
+
+            <!-- Hamburger Menu -->
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-pattern" aria-hidden="true"></div>
+    <div class="container hero-inner reveal">
+      <span class="hero-badge">Get In Touch</span>
+      <h1 class="hero-title">Contact Us</h1>
+      <p class="hero-sub">Have questions? Want to get involved? We'd love to hear from you. Reach out and let's start a conversation.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT INFO CARDS -->
+  <section class="py-lg bg-white">
+    <div class="container">
+      <div class="info-grid reveal">
+        <div class="card info-card">
+          <div class="icon-circle emerald">📍</div>
+          <h3>Visit Us</h3>
+          <p class="muted">123 Hope Street<br/>Charity Lane, NY 10001<br/>United States</p>
+        </div>
+
+        <div class="card info-card">
+          <div class="icon-circle orange">📞</div>
+          <h3>Call Us</h3>
+          <p class="muted">+1 (555) 123-4567<br/>+1 (555) 987-6543<br/>Toll-free: 1-800-HOPE</p>
+        </div>
+
+        <div class="card info-card">
+          <div class="icon-circle blue">✉️</div>
+          <h3>Email Us</h3>
+          <p class="muted">hello@hopehands.org<br/>support@hopehands.org<br/>volunteer@hopehands.org</p>
+        </div>
+
+        <div class="card info-card">
+          <div class="icon-circle purple">⏰</div>
+          <h3>Office Hours</h3>
+          <p class="muted">Mon - Fri: 9AM - 6PM<br/>Saturday: 10AM - 4PM<br/>Sunday: Closed</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM + MAP -->
+  <section class="py-lg bg-stone">
+    <div class="container">
+      <div class="split-grid">
+        <!-- Form -->
+        <div class="panel reveal" id="formPanel">
+          <span class="kicker">Send a Message</span>
+          <h2>We're Here to Help</h2>
+          <p class="muted">Fill out the form below and our team will get back to you within 24 hours.</p>
+
+          <div id="successBox" class="success-box hidden" role="status" aria-live="polite">
+            <div class="success-emoji">💬</div>
+            <h4>Message Sent!</h4>
+            <p>Thank you for reaching out. We'll get back to you soon.</p>
+            <button id="sendAnother" class="btn outline">Send Another Message</button>
+          </div>
+
+          <form id="contactForm" class="form" novalidate>
+            <div class="grid cols-2 gap">
+              <div class="field">
+                <label for="name">Full Name *</label>
+                <input id="name" name="name" type="text" placeholder="John Doe" required />
+                <div class="field-error" data-for="name"></div>
+              </div>
+              <div class="field">
+                <label for="email">Email Address *</label>
+                <input id="email" name="email" type="email" placeholder="john@example.com" required />
+                <div class="field-error" data-for="email"></div>
+              </div>
+            </div>
+
+            <div class="grid cols-2 gap">
+              <div class="field">
+                <label for="phone">Phone Number</label>
+                <input id="phone" name="phone" type="tel" placeholder="+1 (555) 000-0000" />
+              </div>
+
+              <div class="field">
+                <label for="subject">Subject *</label>
+                <div class="custom-select" data-target="subject">
+                  <button type="button" class="select-trigger" aria-haspopup="listbox" aria-expanded="false">
+                    <span class="select-value">Select a subject</span>
+                    <span class="select-arrow">▾</span>
+                  </button>
+                  <ul class="select-options" role="listbox" tabindex="-1">
+                    <li data-value="general" role="option">General Inquiry</li>
+                    <li data-value="donation" role="option">Donation Question</li>
+                    <li data-value="volunteer" role="option">Volunteer Opportunities</li>
+                    <li data-value="partnership" role="option">Partnership Inquiry</li>
+                    <li data-value="media" role="option">Media & Press</li>
+                  </ul>
+                </div>
+                <input type="hidden" id="subject" name="subject" required />
+                <div class="field-error" data-for="subject"></div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="6" placeholder="How can we help you?" required></textarea>
+              <div class="field-error" data-for="message"></div>
+            </div>
+
+            <button type="submit" id="submitBtn" class="btn primary">
+              <span id="submitSpinner" class="spinner hidden" aria-hidden="true"></span>
+              <span id="submitText">Send Message</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Map -->
+        <div class="panel reveal map-panel" aria-hidden="false">
+          <div class="map-box">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1635000000000!5m2!1sen!2s"
+              width="100%" height="100%" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+
+          <div class="offices-card">
+            <h4><span class="globe">🌐</span> Our Global Offices</h4>
+            <div class="office-grid">
+              <div><strong>New York, USA</strong><div class="muted">Headquarters</div></div>
+              <div><strong>London, UK</strong><div class="muted">Regional Office</div></div>
+              <div><strong>Nairobi, Kenya</strong><div class="muted">Field Office</div></div>
+              <div><strong>Mumbai, India</strong><div class="muted">Field Office</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs -->
+  <section class="py-md bg-white">
+    <div class="container">
+      <div class="section-heading reveal">
+        <span class="badge">FAQs</span>
+        <h2>Frequently Asked Questions</h2>
+        <p class="muted">Find answers about donations, volunteering, and more.</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq reveal">
+          <summary>How can I donate?</summary>
+          <div class="faq-body muted">You can donate online through our secure payment portal, by mail, or by phone. We accept credit cards, bank transfers, and checks.</div>
+        </details>
+
+        <details class="faq reveal">
+          <summary>Is my donation tax-deductible?</summary>
+          <div class="faq-body muted">Yes, HopeHands Foundation is a registered 501(c)(3) nonprofit organization. All donations are tax-deductible to the extent allowed by law.</div>
+        </details>
+
+        <details class="faq reveal">
+          <summary>How do I become a volunteer?</summary>
+          <div class="faq-body muted">Visit our Signup page and fill out the volunteer application form. Our team will contact you within 48 hours.</div>
+        </details>
+
+        <details class="faq reveal">
+          <summary>Where does my money go?</summary>
+          <div class="faq-body muted">85% of all donations go directly to our programs. The remaining 15% covers administrative and fundraising costs.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+<script>
+// ========== REVEAL ANIMATION ==========
+const reveals = document.querySelectorAll(".reveal");
+
+function revealOnScroll() {
+  reveals.forEach((el) => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight - 120) {
+      el.classList.add("visible");
+    }
+  });
+}
+
+window.addEventListener("scroll", revealOnScroll);
+window.addEventListener("load", revealOnScroll);
+
+
+// ========== CUSTOM SELECT DROPDOWN ==========
+document.querySelectorAll(".custom-select").forEach(select => {
+  const trigger = select.querySelector(".select-trigger");
+  const options = select.querySelector(".select-options");
+  const valueDisplay = trigger.querySelector(".select-value");
+  const hiddenInput = document.getElementById(select.dataset.target);
+
+  // Open dropdown
+  trigger.addEventListener("click", () => {
+    const expanded = trigger.getAttribute("aria-expanded") === "true";
+    trigger.setAttribute("aria-expanded", !expanded);
+    options.style.display = expanded ? "none" : "block";
+  });
+
+  // Select option
+  options.querySelectorAll("li").forEach(option => {
+    option.addEventListener("click", () => {
+      const value = option.dataset.value;
+      valueDisplay.textContent = option.textContent;
+      hiddenInput.value = value;
+
+      options.style.display = "none";
+      trigger.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  // Click outside closes dropdown
+  document.addEventListener("click", (e) => {
+    if (!select.contains(e.target)) {
+      options.style.display = "none";
+      trigger.setAttribute("aria-expanded", "false");
+    }
+  });
+});
+
+
+// ========== FORM VALIDATION & SUBMIT ==========
+const form = document.getElementById("contactForm");
+const successBox = document.getElementById("successBox");
+const sendAnother = document.getElementById("sendAnother");
+const submitBtn = document.getElementById("submitBtn");
+const submitText = document.getElementById("submitText");
+const spinner = document.getElementById("submitSpinner");
+
+// Show error
+function showError(input, message) {
+  const error = document.querySelector(`.field-error[data-for="${input.id}"]`);
+  error.textContent = message;
+  input.classList.add("error");
+}
+
+// Clear error
+function clearError(input) {
+  const error = document.querySelector(`.field-error[data-for="${input.id}"]`);
+  error.textContent = "";
+  input.classList.remove("error");
+}
+
+// Validate
+function validateForm() {
+  let valid = true;
+
+  form.querySelectorAll("[required]").forEach(input => {
+    if (!input.value.trim()) {
+      showError(input, "This field is required");
+      valid = false;
+    } else {
+      clearError(input);
+    }
+
+    if (input.type === "email") {
+      const pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!pattern.test(input.value)) {
+        showError(input, "Enter a valid email");
+        valid = false;
+      }
+    }
+  });
+
+  return valid;
+}
+
+
+// Submit form
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+
+  if (!validateForm()) return;
+
+  // Start loading
+  spinner.classList.remove("hidden");
+  submitText.textContent = "Sending...";
+  submitBtn.disabled = true;
+
+  // Simulate 1.2 sec server delay
+  setTimeout(() => {
+    form.classList.add("hidden");
+    successBox.classList.remove("hidden");
+
+    // Reset button
+    spinner.classList.add("hidden");
+    submitText.textContent = "Send Message";
+    submitBtn.disabled = false;
+
+    form.reset();
+  }, 1200);
+});
+
+
+// Send another message
+sendAnother.addEventListener("click", () => {
+
+  successBox.classList.add("hidden");
+  form.classList.remove("hidden");
+});
+
+</script>
+
+
+<script src="contact.js"></script>
+</body>
+</html>
+
+
+

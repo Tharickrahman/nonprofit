@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly non profit</title>
+    <link rel="stylesheet" href="das.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/stackly_logo.webp">
+</head>
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/stackly_logo.webp" alt="Transport Logo" class="logo-img">
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item home-dropdown">
+                    <a href="index.html" class="nav-link">Home1</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="home1.html" class="dropdown-link">Home2</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="service.html" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="dash.html" class="nav-link">Dashboard</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="login.html" class="nav-link">Login</a>
+                </li>
+            </ul>
+
+            <!-- Hamburger Menu -->
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+<main class="page">
+  <div class="wrap">
+
+    <!-- Header -->
+    <header class="header">
+      <div>
+        <h1>Impact Dashboard</h1>
+        <p class="sub">Track our collective progress in changing lives</p>
+      </div>
+
+      <div class="controls">
+        <select id="periodSelect" class="select">
+          <option value="year">This Year</option>
+          <option value="quarter">This Quarter</option>
+          <option value="month">This Month</option>
+          <option value="week">This Week</option>
+        </select>
+
+        <button class="btn outline" id="exportBtn">Export ▾</button>
+      </div>
+    </header>
+
+    <!-- Stats grid -->
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-top"><div class="stat-icon">💵</div><div class="stat-change up">+12.5% ▲</div></div>
+        <div class="stat-value" id="stat1">$2,547,890</div>
+        <div class="stat-label">Total Donations</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-top"><div class="stat-icon">👥</div><div class="stat-change up">+8.2% ▲</div></div>
+        <div class="stat-value" id="stat2">15,234</div>
+        <div class="stat-label">Active Donors</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-top"><div class="stat-icon">🎯</div><div class="stat-change up">+15.3% ▲</div></div>
+        <div class="stat-value" id="stat3">127</div>
+        <div class="stat-label">Projects Funded</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-top"><div class="stat-icon">❤️</div><div class="stat-change up">+22.1% ▲</div></div>
+        <div class="stat-value" id="stat4">50,000+</div>
+        <div class="stat-label">Lives Impacted</div>
+      </div>
+    </section>
+
+    <!-- Charts row -->
+    <section class="charts-row">
+      <div class="chart-large card">
+        <div class="card-head">
+          <h3>Donation Trends</h3>
+        </div>
+        <canvas id="donationChart"></canvas>
+      </div>
+
+      <div class="chart-small card">
+        <div class="card-head">
+          <h3>Donation by Category</h3>
+        </div>
+        <canvas id="categoryChart"></canvas>
+        <div id="categoryLegend" class="legend"></div>
+      </div>
+    </section>
+
+    <!-- Projects & Recent Donations -->
+    <section class="two-col">
+      <div class="card">
+        <div class="card-head"><h3>Active Projects</h3></div>
+        <div class="card-body" id="projectsList"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>Recent Donations</h3></div>
+        <div class="card-body" id="recentList"></div>
+      </div>
+    </section>
+
+    <!-- Impact metrics -->
+    <section class="metrics card">
+      <div class="card-head"><h3>Real Impact, Real Numbers</h3></div>
+      <div class="metrics-grid" id="impactGrid"></div>
+    </section>
+
+    <!-- Footer small -->
+   
+  </div>
+</main>
+
+
+</body>
+<script src="script.js"></script>
+</html>
